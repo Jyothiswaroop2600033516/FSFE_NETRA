@@ -83,3 +83,50 @@ nav a:hover {
     font-size: 13px;
     color: white;
 }
+
+.kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+    padding: 30px 20px;
+    width: 100%;
+}
+
+.kpi-card {
+    background: #15253a;
+    border: 2px solid #294665;
+    border-radius: 9px;
+    padding: 16px 12px;
+    min-width: 0;
+    min-height: 156px;
+}
+
+.kpi-card span {
+    display: block;
+    color: #91a8c5;
+    font-size: 10px;
+    font-weight: bold;
+}
+
+.kpi-card h2 {
+    color: #54a5ff;
+    font-size: 23px;
+    margin: 24px 0 12px;
+}
+
+.kpi-card p {
+    color: #91a8c5;
+    font-size: 11px;
+}
+
+.active-card {
+    border: 2px solid #398cff;
+}
+
+@media (max-width: 300px) {
+    .kpi-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+
