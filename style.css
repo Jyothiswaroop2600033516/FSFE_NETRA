@@ -15,9 +15,9 @@ color: #edf4ff;
 font-family: Arial, sans-serif; 
 min-height: 100vh; 
 } 
-/* Applies the same font to form controls */ 
+/* Applies the same font to form controls 
 NETRA 16-Part Execution Plan  |  Page 6 
-NETRA 16-Part Execution Plan  |  Page 7 
+NETRA 16-Part Execution Plan  |  Page 7 */ 
 button, input, select { 
     font-family: inherit; 
 }
@@ -75,7 +75,7 @@ button:hover {
     letter-spacing: 3px; 
 } 
   
-NETRA 16-Part Execution Plan  |  Page 8 
+/*NETRA 16-Part Execution Plan  |  Page 8 */
 .brand p { 
     font-size: 9px; 
     color: #91a8c5; 
